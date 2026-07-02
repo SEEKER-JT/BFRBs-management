@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>癖の科学 - 身体集中反復行動(BFRBs)の克服</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#5E88A6',
+                        background: '#F5F5F7',
+                        surface: '#FFFFFF',
+                        textMain: '#1D1D1F',
+                        textSub: '#86868B'
+                    },
+                    fontFamily: {
+                        sans: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Text"', '"Helvetica Neue"', '"Hiragino Sans"', '"Noto Sans JP"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* カスタムスタイル・アニメーション */
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            background-color: #F5F5F7;
+            color: #1D1D1F;
+        }
+
+        .glass-header {
+            background: rgba(255, 255, 255, 0.72);
+            backdrop-filter: saturate(180%) blur(20px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .card {
+            background-color: #FFFFFF;
+            border-radius: 24px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.02);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+        }
+
+        /* スクロール連動のフェードインアニメーション */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .text-balance {
+            text-wrap: balance;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-primary selection:text-white">
+
+    <!-- ナビゲーションバー -->
+    <header class="fixed top-0 w-full z-50 glass-header">
+        <div class="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between text-sm font-medium">
+            <span class="text-textMain font-semibold">癖の科学</span>
+            <nav class="hidden md:flex gap-8 text-textSub">
+                <a href="#about" class="hover:text-primary transition-colors">BFRBsとは</a>
+                <a href="#causes" class="hover:text-primary transition-colors">原因とリスク</a>
+                <a href="#solutions" class="hover:text-primary transition-colors">行動療法</a>
+                <a href="#summary" class="hover:text-primary transition-colors">まとめ</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section class="min-h-[90vh] flex flex-col justify-center items-center text-center px-4 pt-20 fade-up">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-primary font-semibold tracking-widest text-xs md:text-sm mb-6 uppercase">The Science of Habits</h2>
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-8 text-balance">
+                それは、意志の弱さでは<br class="hidden md:block">ありません。
+            </h1>
+            <p class="text-xl md:text-2xl text-textSub font-light leading-relaxed max-w-2xl mx-auto text-balance">
+                爪噛み、髪むしり。無意識に身体を傷つけてしまう行動。<br>
+                脳の神経回路が引き起こすこの「癖」のメカニズムを知り、<br>
+                科学的なアプローチで克服しましょう。
+            </p>
+        </div>
+        
+        <div class="mt-16 animate-bounce">
+            <i data-lucide="chevron-down" class="text-textSub w-8 h-8"></i>
+        </div>
+    </section>
+
+    <!-- BFRBsとは？ -->
+    <section id="about" class="py-24 bg-surface">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 fade-up">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 tracking-tight">身体集中反復行動<br>(BFRBs)とは何か</h2>
+                    <p class="text-lg text-textSub leading-relaxed mb-6">
+                        日常の中で、「つい爪を噛んでしまう」「無意識に髪を抜いたり皮膚をむしってしまう」。これらは単なる行儀の悪さではなく、医学的に<strong>「身体集中反復行動（BFRBs）」</strong>と呼ばれます。
+                    </p>
+                    <p class="text-lg text-textSub leading-relaxed">
+                        世界人口の約5%がこの影響を受けており、多くの人が抱えている悩みです。適切に対処しなければ、心身に悪影響を及ぼします。
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="card p-6 flex flex-col items-center text-center">
+                        <div class="w-12 h-12 rounded-full bg-[#E5EEF4] text-primary flex items-center justify-center mb-4">
+                            <i data-lucide="hand" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-semibold text-textMain">咬爪症</h3>
+                        <p class="text-sm text-textSub mt-2">爪噛み</p>
+                    </div>
+                    <div class="card p-6 flex flex-col items-center text-center">
+                        <div class="w-12 h-12 rounded-full bg-[#E5EEF4] text-primary flex items-center justify-center mb-4">
+                            <i data-lucide="scissors" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-semibold text-textMain">抜毛症</h3>
+                        <p class="text-sm text-textSub mt-2">毛抜き</p>
+                    </div>
+                    <div class="card p-6 flex flex-col items-center text-center">
+                        <div class="w-12 h-12 rounded-full bg-[#E5EEF4] text-primary flex items-center justify-center mb-4">
+                            <i data-lucide="activity" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-semibold text-textMain">皮膚むしり症</h3>
+                    </div>
+                    <div class="card p-6 flex flex-col items-center text-center">
+                        <div class="w-12 h-12 rounded-full bg-[#E5EEF4] text-primary flex items-center justify-center mb-4">
+                            <i data-lucide="smile" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-semibold text-textMain">唇・頬の内側</h3>
+                        <p class="text-sm text-textSub mt-2">噛む行動</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 原因とリスク -->
+    <section id="causes" class="py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            
+            <div class="text-center mb-16 fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 tracking-tight">なぜ、自分を傷つけてしまうのか。</h2>
+                <p class="text-lg text-textSub">脳が不快な緊張を解消しようとする「自己調整」が主な原因です。</p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-6 mb-24 fade-up">
+                <div class="card p-8">
+                    <i data-lucide="wind" class="text-primary w-8 h-8 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">不安・緊張の緩和</h3>
+                    <p class="text-textSub text-sm leading-relaxed">刺激を与えることで一時的な安心感を得て、不快な緊張状態を和らげようとします。</p>
+                </div>
+                <div class="card p-8">
+                    <i data-lucide="coffee" class="text-primary w-8 h-8 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">退屈の解消</h3>
+                    <p class="text-textSub text-sm leading-relaxed">低刺激の状態で、無意識に脳を活性化させる自己刺激行動として現れます。</p>
+                </div>
+                <div class="card p-8">
+                    <i data-lucide="brain-circuit" class="text-primary w-8 h-8 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">心理的な両価性</h3>
+                    <p class="text-textSub text-sm leading-relaxed">傷つける自己嫌悪と、緊張解放による快感という矛盾した感情が行動を維持させます。</p>
+                </div>
+                <div class="card p-8">
+                    <i data-lucide="search" class="text-primary w-8 h-8 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">完璧主義</h3>
+                    <p class="text-textSub text-sm leading-relaxed">細部へのこだわりや微細な違和感を解消しようとする過程で行動がエスカレートします。</p>
+                </div>
+            </div>
+
+            <div class="bg-surface rounded-3xl p-8 md:p-12 shadow-[0_8px_30px_rgb(0,0,0,0.04)] fade-up">
+                <h3 class="text-2xl font-bold mb-8 text-center">放置することで生じる多面的なリスク</h3>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div>
+                        <h4 class="font-bold text-lg mb-3 flex items-center gap-2">
+                            <i data-lucide="frown" class="text-red-400 w-5 h-5"></i> 歯科的・顔貌の変化
+                        </h4>
+                        <p class="text-sm text-textSub leading-relaxed">顎関節への過度な負荷による炎症、不正咬合（出っ歯・開咬）。口呼吸による顔貌の変形や免疫力低下に直結します。</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-3 flex items-center gap-2">
+                            <i data-lucide="bug" class="text-red-400 w-5 h-5"></i> 身体的・衛生的リスク
+                        </h4>
+                        <p class="text-sm text-textSub leading-relaxed">指先の細菌やウイルスの侵入。傷口からの化膿やイボの誘発、稀に生命に関わる重症感染症への発展リスクがあります。</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-3 flex items-center gap-2">
+                            <i data-lucide="heart-crack" class="text-red-400 w-5 h-5"></i> 精神的負担
+                        </h4>
+                        <p class="text-sm text-textSub leading-relaxed">自制できない自分への恥ずかしさが自己肯定感を著しく低下させ、対人回避や更なるストレスの悪循環を生みます。</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 直し方：行動療法 -->
+    <section id="solutions" class="py-24 bg-surface">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            
+            <div class="text-center mb-16 fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 tracking-tight">科学的に証明された改善方法</h2>
+                <p class="text-lg text-textSub">意思の力（気合い）だけでは直りません。<br>脳の回路を書き換える「行動療法」を実践しましょう。</p>
+            </div>
+
+            <div class="space-y-8 fade-up">
+                
+                <!-- Method 1 -->
+                <div class="card p-8 md:p-10 flex flex-col md:flex-row gap-8 items-start">
+                    <div class="w-16 h-16 shrink-0 bg-primary rounded-2xl flex items-center justify-center text-white text-2xl font-bold shadow-lg shadow-primary/30">
+                        1
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">習慣逆転法</h3>
+                        <p class="text-textSub mb-4">癖が出そうになった時に、その癖が物理的に出来ない「代替行動」をする習慣をつけます。</p>
+                        <div class="bg-background rounded-xl p-4 border border-gray-100">
+                            <strong class="text-sm text-primary block mb-1">【実践法】</strong>
+                            <p class="text-sm leading-relaxed">手が顔に向かうサインに気づいた瞬間、<strong>「拳を強く握る」「手の上に座る」</strong>など、癖と同時には行えない別の動作を30秒〜1分程度維持する。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Method 2 -->
+                <div class="card p-8 md:p-10 flex flex-col md:flex-row gap-8 items-start">
+                    <div class="w-16 h-16 shrink-0 bg-primary rounded-2xl flex items-center justify-center text-white text-2xl font-bold shadow-lg shadow-primary/30">
+                        2
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">デカップリング法</h3>
+                        <p class="text-textSub mb-4">全く違う動作をするのではなく、似たような軌道で「無害な動作」をする癖をつけます。</p>
+                        <div class="bg-background rounded-xl p-4 border border-gray-100">
+                            <strong class="text-sm text-primary block mb-1">【実践法】</strong>
+                            <p class="text-sm leading-relaxed">爪を噛もうとした時に、手を口ではなく<strong>「耳たぶを触る」「鼻を軽く擦る」</strong>などの無害な動きにすり替える。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Method 3 -->
+                <div class="card p-8 md:p-10 flex flex-col md:flex-row gap-8 items-start">
+                    <div class="w-16 h-16 shrink-0 bg-primary rounded-2xl flex items-center justify-center text-white text-2xl font-bold shadow-lg shadow-primary/30">
+                        3
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-2">ハビット・リプレイスメント</h3>
+                        <p class="text-textSub mb-4">自分を傷つける行為を、心地よい触覚刺激に置き換えて習慣化させます。</p>
+                        <div class="bg-background rounded-xl p-4 border border-gray-100">
+                            <strong class="text-sm text-primary block mb-1">【実践法】</strong>
+                            <p class="text-sm leading-relaxed">爪を噛む代わりに、<strong>指先や腕を優しく摩る</strong>。</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="mt-16 bg-[#E5EEF4] rounded-3xl p-8 fade-up text-center">
+                <h4 class="font-bold text-primary mb-4 text-xl">行動療法を習慣化する4つのステップ</h4>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm text-left">
+                    <div class="bg-white p-4 rounded-xl shadow-sm">
+                        <span class="block text-primary font-bold mb-1">STEP 1. 記録</span>
+                        いつ・どこで・どんな気分の時に癖が出るかパターンを特定する。
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm">
+                        <span class="block text-primary font-bold mb-1">STEP 2. 環境調整</span>
+                        クリームを塗る、絆創膏を貼るなど物理的な障壁を高める。
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm">
+                        <span class="block text-primary font-bold mb-1">STEP 3. 実行</span>
+                        上記3つの代替行動を意識的に実践する。
+                    </div>
+                    <div class="bg-white p-4 rounded-xl shadow-sm">
+                        <span class="block text-primary font-bold mb-1">STEP 4. 共有</span>
+                        状態を定期的に他者に見せ、心理的な抑止力を働かせる。
+                    </div>
+                </div>
+                <p class="text-xs text-textSub mt-6">※重症の場合は、人工爪による物理的ガードや、専門医による薬物療法（N-アセチルシステイン等）も有効です。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- まとめ -->
+    <section id="summary" class="py-32">
+        <div class="max-w-3xl mx-auto px-4 text-center fade-up">
+            <h2 class="text-3xl md:text-5xl font-bold mb-8 tracking-tight">癖を直すことは、<br>ストレスマネジメントです。</h2>
+            <p class="text-xl text-textSub leading-relaxed mb-12 text-balance">
+                BFRBsの克服は、現代の超ストレス社会を生き抜くための大切なスキルを身につける作業でもあります。自分が何にストレスを感じているかを探り、適切な対処法を実践し、生活習慣全体を整えていきましょう。
+            </p>
+            <div class="inline-flex items-center justify-center space-x-2 bg-primary text-white px-8 py-4 rounded-full font-semibold shadow-lg shadow-primary/40 hover:scale-105 transition-transform cursor-default">
+                <i data-lucide="shield-check" class="w-5 h-5"></i>
+                <span>自分自身を、正しくコントロールする</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-gray-200 py-8 text-center text-sm text-textSub bg-surface">
+        <p>&copy; 2026 癖の科学 - The Science of Habits. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Lucideアイコンの初期化
+        lucide.createIcons();
+
+        // スクロール時のフェードインアニメーション制御
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const fadeElements = document.querySelectorAll('.fade-up');
+            fadeElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
